@@ -30,7 +30,7 @@ export const InquiryPopup = () => {
     const inquiryId = uuidv4();
     
     // 1. Local DB
-    await fetch('/api/inquiries', {
+    await fetch(`${import.meta.env.VITE_API_URL}/api/inquiries`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ id: inquiryId, ...formData })

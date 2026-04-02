@@ -7,7 +7,7 @@ export function useRoleSwitch() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch('/api/me')
+    fetch(`${import.meta.env.VITE_API_URL}/api/me`)
       .then(res => res.json())
       .then(data => {
         setUser(data);
@@ -30,7 +30,7 @@ export function useRoleSwitch() {
   };
 
   const refreshUser = async () => {
-    const res = await fetch('/api/me');
+    const res = await fetch(`${import.meta.env.VITE_API_URL}/api/me`);
     const data = await res.json();
     setUser(data);
   };

@@ -89,7 +89,7 @@ export const NotificationProvider: ({ children }: { children: React.ReactNode })
 
   useEffect(() => {
     const deviceId = getDeviceId();
-    const newSocket = io();
+    const newSocket = io(import.meta.env.VITE_API_URL);
     setSocket(newSocket);
 
     // Join Unique Device Room
