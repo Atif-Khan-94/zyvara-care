@@ -1,0 +1,87 @@
+{
+  "appointments": [
+    {
+      "id": "f6bc12ed-3f1e-4ac4-8c34-19960f6f0796",
+      "patient_id": "device_6mpawws11",
+      "service_type": "Vaccination",
+      "price": 849,
+      "patient_name": "john",
+      "patient_email": "cybercoders851@gmail.com",
+      "patient_phone": "9312241442",
+      "patient_address": "delhi india",
+      "scheduled_at": "2025-04-28",
+      "status": "arrived",
+      "is_new": false,
+      "created_at": "2026-03-15T17:21:10.539Z",
+      "doctor_name": "anas",
+      "doctor_contact": "8860022021",
+      "doctor_eta": "15 mins"
+    }
+  ],
+  "blogs": [
+    {
+      "id": "blog_1",
+      "title": "The Future of Home Healthcare in India",
+      "excerpt": "How technology is bridging the gap between hospitals and homes.",
+      "content": "Full content about home healthcare trends...",
+      "image_url": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80",
+      "created_at": "2026-03-15T17:19:25.959Z"
+    },
+    {
+      "id": "blog_2",
+      "title": "Managing Chronic Conditions at Home",
+      "excerpt": "Tips for elderly care and long-term health management.",
+      "content": "Detailed guide on chronic care...",
+      "image_url": "https://images.unsplash.com/photo-1581056771107-24ca5f033842?auto=format&fit=crop&w=800&q=80",
+      "created_at": "2026-03-15T17:19:25.959Z"
+    },
+    {
+      "id": "blog_3",
+      "title": "Why Home Visits are Better for Kids",
+      "excerpt": "Reducing anxiety and improving outcomes for pediatric patients.",
+      "content": "Pediatric home visit benefits...",
+      "image_url": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&q=80",
+      "created_at": "2026-03-15T17:19:25.959Z"
+    }
+  ],
+  "careers": [
+    {
+      "id": "career_1",
+      "title": "Registered Nurse (Home Care)",
+      "requirements": "3+ years experience, ICU background preferred, valid license.",
+      "is_active": true,
+      "created_at": "2026-03-15T17:19:25.959Z"
+    },
+    {
+      "id": "career_2",
+      "title": "General Physician",
+      "requirements": "MBBS with 5+ years experience, passion for home health.",
+      "is_active": true,
+      "created_at": "2026-03-15T17:19:25.959Z"
+    }
+  ],
+  "inquiries": [],
+  "doctors": [
+    {
+      "id": "doc_1",
+      "name": "Dr. Sarah Johnson",
+      "speciality": "Cardiologist",
+      "photo_url": "https://images.unsplash.com/photo-1559839734-2b71f153678e?auto=format&fit=crop&w=800&q=80",
+      "created_at": "2026-03-15T17:19:25.959Z"
+    },
+    {
+      "id": "doc_2",
+      "name": "Dr. Michael Chen",
+      "speciality": "Pediatrician",
+      "photo_url": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80",
+      "created_at": "2026-03-15T17:19:25.959Z"
+    },
+    {
+      "id": "doc_3",
+      "name": "Dr. Emily Rodriguez",
+      "speciality": "Neurologist",
+      "photo_url": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80",
+      "created_at": "2026-03-15T17:19:25.959Z"
+    }
+  ]
+}
