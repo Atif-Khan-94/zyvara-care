@@ -49,7 +49,7 @@ export const Contact = () => {
       if (result.success) {
         // Also save to our backend/MongoDB
         try {
-          await fetch(`${import.meta.env.VITE_API_URL}/api/inquiries`, {
+          await fetch("/api/inquiries", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
@@ -67,9 +67,11 @@ export const Contact = () => {
         setSubmitted(true);
       } else {
         console.error('Web3Forms Error:', result.message);
+        alert('Failed to send message: ' + result.message);
       }
     } catch (err) {
       console.error('Web3Forms Fetch Error:', err);
+      alert('An error occurred while sending the message.');
     } finally {
       setLoading(false);
     }

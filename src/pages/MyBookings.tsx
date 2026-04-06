@@ -9,7 +9,7 @@ export const MyBookings = () => {
 
   const fetchBookings = () => {
     const patientId = localStorage.getItem('zyvara_device_id') || 'guest';
-    fetch(`${import.meta.env.VITE_API_URL}/api/my-bookings/${patientId}`)
+    fetch(`/api/my-bookings/${patientId}`)
       .then(res => res.json())
       .then(data => {
         setBookings(data);

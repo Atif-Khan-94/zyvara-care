@@ -57,11 +57,12 @@ export default function App() {
       });
       const result = await response.json();
       if (result.success) {
-        console.log('Application submitted successfully!');
+        alert('Application submitted successfully!');
         setShowCareers(false);
         setCareerForm({ name: '', phone: '', cv: '', linkedin: '' });
       } else {
         console.error('Web3Forms Career Error:', result.message);
+        alert('Failed to submit: ' + result.message);
       }
     } catch (err) {
       console.error('Career submission error:', err);
@@ -94,7 +95,7 @@ export default function App() {
       });
       const result = await response.json();
       if (result.success) {
-        console.log('Subscribed successfully!');
+        alert('Subscribed successfully!');
         setNewsletterEmail('');
       } else {
         console.error('Web3Forms Newsletter Error:', result.message);
@@ -149,15 +150,13 @@ export default function App() {
         <footer className="pt-32 pb-10 bg-[#1B2B4B] text-white px-6 relative overflow-hidden">
           <div className="max-w-7xl mx-auto grid md:grid-cols-4 gap-16 relative z-10">
             <div className="col-span-2">
-              <div className="flex items-center mb-8">
-                <div className="h-14 md:h-16 flex items-center justify-start">
-                  <img 
-                    src="/logo-white.png" 
-                    alt="Zyvara Care Logo" 
-                    className="h-full w-auto object-contain"
-                    referrerPolicy="no-referrer"
-                  />
-                </div>
+              <div className="flex items-center gap-2 mb-8">
+                <img 
+                  src="./logo.png" 
+                  alt="Zyvara Care Logo" 
+                  className="h-16 w-auto brightness-0 invert"
+                  referrerPolicy="no-referrer"
+                />
               </div>
               <p className="text-slate-400 max-w-sm leading-relaxed text-lg">
                 Bridging the gap between the stethoscope and the sofa. Premium home-visit medical care scaling across India.

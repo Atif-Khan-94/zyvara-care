@@ -1,7 +1,7 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
 import { io, Socket } from 'socket.io-client';
 import { motion, AnimatePresence } from 'motion/react';
-import { Bell, X, CheckCircle, Info } from 'lucide-react';
+import { Bell, X, CheckCircle, Info, AlertCircle } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
 
 interface Notification {
@@ -50,7 +50,8 @@ export const NotificationProvider: ({ children }: { children: React.ReactNode })
       setPermissionStatus(permission);
       
       if (permission === 'granted') {
-        // Permission granted
+        // Show a test notification immediately to confirm
+        showNativeNotification('Notifications Enabled!', 'You will now receive booking updates on this device.');
       }
       return permission;
     }
@@ -89,7 +90,7 @@ export const NotificationProvider: ({ children }: { children: React.ReactNode })
 
   useEffect(() => {
     const deviceId = getDeviceId();
-    const newSocket = io(import.meta.env.VITE_API_URL);
+    const newSocket = io();
     setSocket(newSocket);
 
     // Join Unique Device Room
@@ -149,6 +150,17 @@ export const NotificationProvider: ({ children }: { children: React.ReactNode })
         </div>
       )}
 
+      {permissionStatus === 'granted' && (
+        <div className="fixed bottom-24 right-6 z-[100]">
+           <button 
+            onClick={() => showNativeNotification('Test Notification', 'This is how your booking updates will appear!')}
+            className="bg-white/10 backdrop-blur-md text-white/60 p-2 rounded-full hover:bg-white/20 transition-all text-[10px] font-bold uppercase tracking-tighter"
+          >
+            Test Alert
+          </button>
+        </div>
+      )}
+      
       {/* Notification UI */}
       <div className="fixed bottom-6 right-6 z-[100] flex flex-col gap-4 pointer-events-none">
         <AnimatePresence>

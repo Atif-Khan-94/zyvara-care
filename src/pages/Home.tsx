@@ -77,8 +77,8 @@ export const Home = () => {
   }, []);
 
   useEffect(() => {
-    fetch(`${import.meta.env.VITE_API_URL}/api/blogs`).then(res => res.json()).then(setBlogs);
-    fetch(`${import.meta.env.VITE_API_URL}/api/doctors`).then(res => res.json()).then(setDoctors);
+    fetch('/api/blogs').then(res => res.json()).then(setBlogs);
+    fetch('/api/doctors').then(res => res.json()).then(setDoctors);
   }, []);
 
   const specialties = [

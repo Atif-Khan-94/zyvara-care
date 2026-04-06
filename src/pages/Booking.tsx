@@ -49,7 +49,7 @@ export const Booking = () => {
 
     try {
       // 1. Save to local DB
-      await fetch(`${import.meta.env.VITE_API_URL}/api/bookings`, {
+      await fetch('/api/bookings', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

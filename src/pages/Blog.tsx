@@ -10,7 +10,7 @@ export const Blog = () => {
   const [searchQuery, setSearchQuery] = useState('');
 
   useEffect(() => {
-    fetch(`${import.meta.env.VITE_API_URL}/api/blogs`)
+    fetch('/api/blogs')
       .then(res => res.json())
       .then(data => {
         setBlogs(data);

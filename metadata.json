@@ -1,6 +1,6 @@
 {
-  "name": "Zyvara Care | Home-Visit Medical Consultation",
-  "description": "Premium home-visit medical consultations, nursing care, and physiotherapy across India. Book a verified doctor visit at home today.",
+  "name": "ZYVARA CARE",
+  "description": "A high-end, dual-sided healthcare ecosystem for seamless home-visit doctor bookings and practitioner management.",
   "requestFramePermissions": [
     "geolocation"
   ]
